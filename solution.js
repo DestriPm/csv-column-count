@@ -51,8 +51,7 @@ if (require.main === module) {
     if (args.length >= 2) {
         processFile(args[0], args[1]);
     } else {
-        const id = args[0] || 'ex1-brief';
-        processFile('/input/' + id + '.in', '/output/' + id + '.out');
+        processFile('/input/ex1-brief.in', '/output/ex1-brief.out');
     }
 }
 
